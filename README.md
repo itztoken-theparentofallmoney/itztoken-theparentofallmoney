@@ -1,5 +1,5 @@
 ## Hellooooooo this is my pt profile, so heya you see me in game say hi
--im a huge shedletsky. builderman and noli kin
+-im a huge shedletsky. builderman. ivan and noli kin
 
 -superrr into money can you tell lol.
 
